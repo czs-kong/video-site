@@ -428,6 +428,7 @@ const player = document.getElementById('player');
 const vsrc = document.getElementById('vsrc');
 document.getElementById('quality').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
+  autoFallback = false;
   document.querySelectorAll('#quality button').forEach(x => x.classList.toggle('on', x === b));
   const t = player.currentTime, playing = !player.paused;
   player.src = 'video/shenzhen-' + b.dataset.q + '.mp4';
@@ -438,6 +439,22 @@ document.getElementById('quality').addEventListener('click', e => {
     if (playing) player.play().catch(() => {});
   });
 });
+let autoFallback = false;
+function fallback720() {
+  if (autoFallback) return;
+  autoFallback = true;
+  const t = player.currentTime, playing = !player.paused;
+  document.querySelectorAll('#quality button').forEach(x => x.classList.toggle('on', x.dataset.q === '720p'));
+  player.src = 'video/shenzhen-720p.mp4';
+  player.load();
+  player.addEventListener('loadedmetadata', function once() {
+    player.removeEventListener('loadedmetadata', once);
+    player.currentTime = t;
+    if (playing) player.play().catch(() => {});
+  });
+}
+vsrc.addEventListener('error', fallback720);
+player.addEventListener('error', fallback720);
 
 /* chapter filter */
 const grid = document.getElementById('grid');
