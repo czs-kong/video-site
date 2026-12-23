@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陈祖善 · 影像档案 · 《深圳：鹏程万里，圳等你来》</title>
+<meta name="description" content="陈祖善的 AI 影像作品档案：四分钟城市短片《深圳：鹏程万里，圳等你来》，20 个镜头全部由 AI 生成。">
+<style>
+:root{
+  --paper:#F4F8FC; --card:#FFFFFF; --ink:#1B2B3F; --ink-2:#5B7089; --line:#D9E4F0;
+  --seal:#2563A8; --seal-deep:#1B4B82; --seal-soft:rgba(37,99,168,.09);
+  --gold:#3A8BB8; --gold-soft:rgba(58,139,184,.11);
+  --serif:'Noto Serif SC','Songti SC',SimSun,serif;
+  --sans:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
+  --shadow:0 10px 30px rgba(30,60,95,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;border:none;background:none;cursor:pointer;color:inherit}
+.container{max-width:1080px;margin:0 auto;padding:0 22px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(244,248,252,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:17px}
+.seal{width:30px;height:30px;flex:none}
+.nav-links{display:flex;gap:6px}
+.nav-links a{font-size:14px;color:var(--ink-2);padding:7px 13px;border-radius:8px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--seal);background:var(--seal-soft)}
+/* hero */
+.hero{padding:56px 22px 42px;text-align:center}
+.hero .seal-lg{width:64px;height:64px;margin:0 auto 20px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,50px);letter-spacing:.06em;line-height:1.2;animation:fadeUp .7s ease both}
+.hero .sub{margin-top:8px;font-family:var(--serif);font-weight:600;font-size:clamp(15px,2.4vw,19px);color:var(--ink-2);letter-spacing:.18em;animation:fadeUp .7s .08s ease both}
+.hero .motto{margin-top:14px;font-size:14px;color:var(--ink-2);animation:fadeUp .7s .16s ease both}
+.stats{margin:34px auto 0;display:flex;justify-content:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);animation:fadeUp .7s .24s ease both}
+.stat{flex:1;max-width:200px;padding:20px 10px}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat .num{font-family:var(--serif);font-weight:700;font-size:clamp(26px,4vw,34px);color:var(--seal);line-height:1.2}
+.stat .num small{font-size:.5em;font-weight:600;margin-left:2px}
+.stat .num.gold{color:var(--gold)}
+.stat .lbl{margin-top:4px;font-size:12.5px;color:var(--ink-2);letter-spacing:.08em}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+/* section */
+.section{padding:48px 0 22px;scroll-margin-top:66px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.section-head .marker{width:10px;height:10px;background:var(--seal);border-radius:2.5px;flex:none;transform:translateY(-1px)}
+.section-head .marker.gold{background:var(--gold)}
+.section-head h2{font-family:var(--serif);font-weight:700;font-size:clamp(24px,3.6vw,30px);letter-spacing:.02em}
+.section-head .count{font-size:13px;color:var(--ink-2);letter-spacing:.06em}
+/* film */
+.film{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.film video{width:100%;aspect-ratio:16/9;display:block;background:#10151c}
+.film-body{padding:20px 24px 24px}
+.film-title{font-family:var(--serif);font-weight:700;font-size:clamp(20px,3vw,26px);letter-spacing:.02em}
+.film-en{margin-top:2px;font-size:12.5px;letter-spacing:.14em;color:var(--ink-2)}
+.film-desc{margin-top:12px;font-size:14px;color:var(--ink-2);line-height:1.9}
+.specs{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.spec{font-size:12.5px;color:var(--ink-2);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.film-actions{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.seg button{font-size:13px;padding:8px 14px;color:var(--ink-2)}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--seal);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink);transition:all .2s}
+.btn:hover{border-color:#B9CFE6;background:#F1F7FD}
+.btn-primary{background:var(--seal);border-color:var(--seal);color:#fff}
+.btn-primary:hover{background:var(--seal-deep);border-color:var(--seal-deep)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.fchip{font-size:13px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:all .2s}
+.fchip span{margin-left:6px;font-size:11px;color:#8397AE}
+.fchip:hover{border-color:#B9CFE6}
+.fchip.active{background:var(--seal);border-color:var(--seal);color:#fff}
+.fchip.active span{color:rgba(255,255,255,.7)}
+/* grid & cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;padding-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s,opacity .25s;animation:fadeUp .5s ease both}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:var(--shadow);outline:none;border-color:#B9CFE6}
+.card-media{position:relative;aspect-ratio:16/9;background:#E8F0F8;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.04)}
+.tc{position:absolute;right:10px;bottom:10px;font-size:11.5px;color:#EEF4FA;background:rgba(16,28,45,.62);padding:2px 8px;border-radius:6px;letter-spacing:.05em}
+.card-body{padding:14px 18px 18px}
+.card-title{margin-top:8px;font-family:var(--serif);font-weight:700;font-size:17.5px;line-height:1.4}
+.card-en{font-size:11px;letter-spacing:.13em;color:var(--ink-2);margin-top:2px}
+.card-vo{margin-top:8px;font-size:13px;color:var(--ink-2);line-height:1.7}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;letter-spacing:.08em;padding:3px 10px;border-radius:999px;background:var(--seal-soft);color:var(--seal)}
+.chip i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.chip-1{background:rgba(47,124,140,.10);color:#2E6E7C}
+.chip-2{background:rgba(60,90,190,.10);color:#3558B0}
+.chip-3{background:var(--gold-soft);color:var(--gold)}
+.chip-4{background:rgba(27,43,63,.08);color:var(--ink)}
+/* making */
+.making{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;padding-bottom:12px}
+.mk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.mk .no{font-family:var(--serif);font-size:13px;color:var(--seal);letter-spacing:.1em}
+.mk h3{font-family:var(--serif);font-size:17px;margin-top:4px}
+.mk p{font-size:13px;color:var(--ink-2);line-height:1.8;margin-top:8px}
+.flow{margin-top:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-size:13px;color:var(--ink-2);line-height:1.9}
+.flow b{color:var(--ink);font-weight:600}
+/* footer */
+footer{margin-top:48px;background:#142B47;color:#B9C9DC;padding:38px 22px 44px}
+.foot-inner{max-width:1080px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#F2F7FC;font-family:var(--serif);font-weight:600;font-size:15px}
+.foot-brand .seal{width:26px;height:26px}
+.foot-note{font-size:12.5px;line-height:2;text-align:right;color:#93A9C3}
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;display:none}
+.lightbox.open{display:block}
+.lb-backdrop{position:absolute;inset:0;background:rgba(15,28,45,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.lb-panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(760px,calc(100vw - 32px));max-height:calc(100vh - 40px);background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 70px rgba(15,28,45,.35)}
+.lb-media{position:relative;aspect-ratio:16/9;background:#10151c;flex:none}
+.lb-media img{width:100%;height:100%;object-fit:cover}
+.lb-close{position:absolute;top:12px;right:12px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--ink);line-height:1}
+.lb-close:hover{background:#E9F1F9}
+.lb-body{padding:20px 26px 24px;overflow-y:auto}
+.lb-body h3{margin-top:10px;font-family:var(--serif);font-weight:700;font-size:22px}
+.lb-en{font-size:12px;letter-spacing:.14em;color:var(--ink-2);margin-top:2px}
+.lb-row{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;display:flex;gap:14px;font-size:13.5px}
+.lb-row .m{flex:none;width:60px;color:var(--ink-2)}
+.lb-row p{flex:1;line-height:1.8}
+.lb-row p.en{color:var(--ink-2);font-style:italic}
+/* fab & toast */
+.fab{position:fixed;right:22px;bottom:24px;z-index:90;height:46px;padding:0 16px;border-radius:999px;background:var(--seal);color:#fff;display:flex;align-items:center;gap:8px;font-size:13px;box-shadow:0 8px 24px rgba(37,99,168,.35);transition:transform .2s,background .2s}
+.fab:hover{background:var(--seal-deep);transform:translateY(-2px)}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,12px);background:#142B47;color:#F2F7FC;font-size:13px;padding:10px 18px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:640px){
+  .hero{padding:44px 20px 32px}
+  .nav-links a{font-size:13px;padding:7px 9px}
+  .stat{padding:16px 4px}
+  .grid{grid-template-columns:1fr;gap:18px}
+  .film-body{padding:16px 16px 20px}
+  .foot-inner{flex-direction:column;align-items:flex-start}
+  .foot-note{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#top"><svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="10" fill="#2563A8"/><rect x="8" y="8" width="48" height="48" rx="6" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/><text x="32" y="45" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',SimSun,serif" font-size="36" font-weight="700" fill="#F4F8FC">善</text></svg><span>陈祖善 · 影像档案</span></a>
+    <nav class="nav-links">
+      <a href="#film">影片</a>
+      <a href="#shots">分镜</a>
+      <a href="#making">制作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="seal-lg"><svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="10" fill="#2563A8"/><rect x="8" y="8" width="48" height="48" rx="6" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/><text x="32" y="45" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',SimSun,serif" font-size="36" font-weight="700" fill="#F4F8FC">善</text></svg></div>
+    <h1>陈祖善</h1>
+    <div class="sub">AI 影像 · 城市短片</div>
+    <div class="motto">鹏程万里，圳等你来</div>
+    <div class="stats">
+      <div class="stat"><div class="num">4<small>分</small>00<small>秒</small></div><div class="lbl">片长</div></div>
+      <div class="stat"><div class="num gold">20</div><div class="lbl">镜头</div></div>
+      <div class="stat"><div class="num">5</div><div class="lbl">章节</div></div>
+      <div class="stat"><div class="num gold">100%</div><div class="lbl">AI 生成画面</div></div>
+    </div>
+  </section>
+
+  <section class="section container" id="film">
+    <div class="section-head"><span class="marker"></span><h2>主影片</h2><span class="count">《深圳：鹏程万里，圳等你来》</span></div>
+    <div class="film">
+      <video id="player" poster="poster.jpg" controls playsinline preload="metadata">
+        <source id="vsrc" src="video/shenzhen-1080p.mp4" type="video/mp4">
+      </video>
+      <div class="film-body">
+        <div class="film-title">深圳：鹏程万里，圳等你来</div>
+        <div class="film-en">SHENZHEN — BOUNDLESS HORIZONS, WAITING FOR YOU</div>
+        <p class="film-desc">四分钟城市短片。从深圳湾的破晓，到梧桐山的云海；从平安金融中心的塔尖，到东门老街的烟火；从大鹏所城的六百年海风，到大小梅沙的海岸线。20 个镜头，全部由 AI 生成，配以原版男声旁白与本地合成的配乐，在片尾的万家灯火中收束。</p>
+        <div class="specs">
+          <span class="spec">时长 04:00</span>
+          <span class="spec">1920 × 1080 · 24fps</span>
+          <span class="spec">H.264 · AAC 立体声</span>
+          <span class="spec">20 个镜头 · 5 个章节</span>
+        </div>
+        <div class="film-actions">
+          <div class="seg" id="quality" role="group" aria-label="清晰度">
+            <button class="on" data-q="1080p">高清 1080p</button>
+            <button data-q="720p">流畅 720p</button>
+          </div>
+          <a class="btn btn-primary" href="video/shenzhen-1080p.mp4" download>下载 1080p</a>
+          <a class="btn" href="video/shenzhen-720p.mp4" download>下载 720p</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="shots">
+    <div class="section-head"><span class="marker gold"></span><h2>分镜</h2><span class="count">20 个镜头</span></div>
+    <div class="filters" id="filters"><button class="fchip active" data-ch="all">全部<span>20</span></button><button class="fchip" data-ch="序">序<span>1</span></button><button class="fchip" data-ch="山海">山海<span>6</span></button><button class="fchip" data-ch="创新">创新<span>6</span></button><button class="fchip" data-ch="烟火">烟火<span>5</span></button><button class="fchip" data-ch="终">终<span>2</span></button></div>
+    <div class="grid" id="grid">
+      <article class="card" tabindex="0" role="button" data-i="0" aria-label="深圳湾">
+        <div class="card-media"><img src="shots/s01.jpg" alt="深圳湾" loading="lazy"><span class="tc">00:00</span></div>
+        <div class="card-body">
+          <span class="chip chip-0"><i></i>序</span>
+          <h3 class="card-title">深圳湾</h3>
+          <p class="card-en">SHENZHEN BAY</p>
+          <p class="card-vo">南海之滨，有一座城，名字里藏着鹏鸟的翅膀。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="1" aria-label="梧桐山">
+        <div class="card-media"><img src="shots/s02.jpg" alt="梧桐山" loading="lazy"><span class="tc">00:14</span></div>
+        <div class="card-body">
+          <span class="chip chip-1"><i></i>山海</span>
+          <h3 class="card-title">梧桐山</h3>
+          <p class="card-en">WUTONG MOUNTAIN</p>
+          <p class="card-vo">山在这里入海，城在山海之间生长。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="2" aria-label="天文台">
+        <div class="card-media"><img src="shots/s17.jpg" alt="天文台" loading="lazy"><span class="tc">00:26</span></div>
+        <div class="card-body">
+          <span class="chip chip-1"><i></i>山海</span>
+          <h3 class="card-title">天文台</h3>
+          <p class="card-en">SHENZHEN OBSERVATORY</p>
+          <p class="card-vo">星空之下，这座城也在仰望。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="3" aria-label="大鹏所城">
+        <div class="card-media"><img src="shots/s03.jpg" alt="大鹏所城" loading="lazy"><span class="tc">00:41</span></div>
+        <div class="card-body">
+          <span class="chip chip-1"><i></i>山海</span>
+          <h3 class="card-title">大鹏所城</h3>
+          <p class="card-en">DAPENG FORTRESS</p>
+          <p class="card-vo">六百年的所城，墙砖里都是海风。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="4" aria-label="较场尾">
+        <div class="card-media"><img src="shots/s04.jpg" alt="较场尾" loading="lazy"><span class="tc">00:53</span></div>
+        <div class="card-body">
+          <span class="chip chip-1"><i></i>山海</span>
+          <h3 class="card-title">较场尾</h3>
+          <p class="card-en">JIAOCHANGWEI COAST</p>
+          <p class="card-vo">海，是这座城的起点。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="5" aria-label="甘坑客家小镇">
+        <div class="card-media"><img src="shots/s05.jpg" alt="甘坑客家小镇" loading="lazy"><span class="tc">01:04</span></div>
+        <div class="card-body">
+          <span class="chip chip-1"><i></i>山海</span>
+          <h3 class="card-title">甘坑客家小镇</h3>
+          <p class="card-en">GANKENG HAKKA TOWN</p>
+          <p class="card-vo">围屋的灯笼，还照着旧时的光。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="6" aria-label="莲花山公园">
+        <div class="card-media"><img src="shots/s18.jpg" alt="莲花山公园" loading="lazy"><span class="tc">01:16</span></div>
+        <div class="card-body">
+          <span class="chip chip-1"><i></i>山海</span>
+          <h3 class="card-title">莲花山公园</h3>
+          <p class="card-en">LIANHUASHAN PARK</p>
+          <p class="card-vo">山顶的风，吹过整座城。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="7" aria-label="平安金融中心">
+        <div class="card-media"><img src="shots/s06.jpg" alt="平安金融中心" loading="lazy"><span class="tc">01:31</span></div>
+        <div class="card-body">
+          <span class="chip chip-2"><i></i>创新</span>
+          <h3 class="card-title">平安金融中心</h3>
+          <p class="card-en">PING AN IFC · 599M</p>
+          <p class="card-vo">从渔村到都市，只用了四十年。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="8" aria-label="市民中心">
+        <div class="card-media"><img src="shots/s07.jpg" alt="市民中心" loading="lazy"><span class="tc">01:43</span></div>
+        <div class="card-body">
+          <span class="chip chip-2"><i></i>创新</span>
+          <h3 class="card-title">市民中心</h3>
+          <p class="card-en">CIVIC CENTER</p>
+          <p class="card-vo">每一扇亮着的窗，都是一个向前的念头。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="9" aria-label="龙岗双子塔">
+        <div class="card-media"><img src="shots/s19.jpg" alt="龙岗双子塔" loading="lazy"><span class="tc">01:56</span></div>
+        <div class="card-body">
+          <span class="chip chip-2"><i></i>创新</span>
+          <h3 class="card-title">龙岗双子塔</h3>
+          <p class="card-en">LONGGANG TWIN TOWERS</p>
+          <p class="card-vo">双塔并立，托起东部的天空。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="10" aria-label="无人机灯光秀">
+        <div class="card-media"><img src="shots/s08.jpg" alt="无人机灯光秀" loading="lazy"><span class="tc">02:08</span></div>
+        <div class="card-body">
+          <span class="chip chip-2"><i></i>创新</span>
+          <h3 class="card-title">无人机灯光秀</h3>
+          <p class="card-en">DRONE LIGHT SHOW</p>
+          <p class="card-vo">无人机在夜空里，写下一只鹏。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="11" aria-label="高新科技园">
+        <div class="card-media"><img src="shots/s09.jpg" alt="高新科技园" loading="lazy"><span class="tc">02:19</span></div>
+        <div class="card-body">
+          <span class="chip chip-2"><i></i>创新</span>
+          <h3 class="card-title">高新科技园</h3>
+          <p class="card-en">HIGH-TECH PARK</p>
+          <p class="card-vo">代码与灯光，在这里汇成一条河。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="12" aria-label="深圳北站">
+        <div class="card-media"><img src="shots/s10.jpg" alt="深圳北站" loading="lazy"><span class="tc">02:29</span></div>
+        <div class="card-body">
+          <span class="chip chip-2"><i></i>创新</span>
+          <h3 class="card-title">深圳北站</h3>
+          <p class="card-en">SHENZHEN NORTH STATION</p>
+          <p class="card-vo">速度，是这座城的呼吸。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="13" aria-label="东门老街">
+        <div class="card-media"><img src="shots/s11.jpg" alt="东门老街" loading="lazy"><span class="tc">02:40</span></div>
+        <div class="card-body">
+          <span class="chip chip-3"><i></i>烟火</span>
+          <h3 class="card-title">东门老街</h3>
+          <p class="card-en">DONGMEN OLD STREET</p>
+          <p class="card-vo">但深圳，不只有速度。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="14" aria-label="早茶">
+        <div class="card-media"><img src="shots/s12.jpg" alt="早茶" loading="lazy"><span class="tc">02:50</span></div>
+        <div class="card-body">
+          <span class="chip chip-3"><i></i>烟火</span>
+          <h3 class="card-title">早茶</h3>
+          <p class="card-en">CANTONESE DIM SUM</p>
+          <p class="card-vo">一盅两件，热气腾腾，是日子本身。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="15" aria-label="粤剧">
+        <div class="card-media"><img src="shots/s13.jpg" alt="粤剧" loading="lazy"><span class="tc">03:01</span></div>
+        <div class="card-body">
+          <span class="chip chip-3"><i></i>烟火</span>
+          <h3 class="card-title">粤剧</h3>
+          <p class="card-en">CANTONESE OPERA</p>
+          <p class="card-vo">粤韵悠长，水袖一甩，就是百年。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="16" aria-label="蛇口">
+        <div class="card-media"><img src="shots/s14.jpg" alt="蛇口" loading="lazy"><span class="tc">03:11</span></div>
+        <div class="card-body">
+          <span class="chip chip-3"><i></i>烟火</span>
+          <h3 class="card-title">蛇口</h3>
+          <p class="card-en">SHEKOU</p>
+          <p class="card-vo">灯火落在海上，像一场不散的宴。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="17" aria-label="大小梅沙">
+        <div class="card-media"><img src="shots/s20.jpg" alt="大小梅沙" loading="lazy"><span class="tc">03:22</span></div>
+        <div class="card-body">
+          <span class="chip chip-3"><i></i>烟火</span>
+          <h3 class="card-title">大小梅沙</h3>
+          <p class="card-en">DAMEISHA &amp; XIAOMEISHA</p>
+          <p class="card-vo">东部的海，把这座城轻轻抱住。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="18" aria-label="湾区之光">
+        <div class="card-media"><img src="shots/s15.jpg" alt="湾区之光" loading="lazy"><span class="tc">03:34</span></div>
+        <div class="card-body">
+          <span class="chip chip-4"><i></i>终</span>
+          <h3 class="card-title">湾区之光</h3>
+          <p class="card-en">BAY GLORY FERRIS WHEEL</p>
+          <p class="card-vo">鹏程万里，不止于远方。</p>
+        </div>
+      </article>
+      <article class="card" tabindex="0" role="button" data-i="19" aria-label="深圳">
+        <div class="card-media"><img src="shots/s16.jpg" alt="深圳" loading="lazy"><span class="tc">03:45</span></div>
+        <div class="card-body">
+          <span class="chip chip-4"><i></i>终</span>
+          <h3 class="card-title">深圳</h3>
+          <p class="card-en">SHENZHEN</p>
+          <p class="card-vo">深圳，圳等你来。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section container" id="making">
+    <div class="section-head"><span class="marker"></span><h2>制作</h2><span class="count">关键帧 → 视频 → 配音 → 后期</span></div>
+    <div class="making">
+      <div class="mk"><div class="no">01 · 关键帧</div><h3>ImageGen</h3><p>先用文生图生成统一风格的关键帧（3D CG 渲染质感、低饱和胶片调色、青灰主调配暖橙），把整部片子的视觉基调锁在图片里。</p></div>
+      <div class="mk"><div class="no">02 · 图生视频</div><h3>VideoGen · Wan 3.0</h3><p>以关键帧为首帧生成 10 秒视频，视频模型只负责运动与镜头；新增四个镜头由 Flova 上的 Wan 3.0 生成。</p></div>
+      <div class="mk"><div class="no">03 · 配音</div><h3>MiniMax 同音色</h3><p>旁白使用原旁白的同一模型与音色，新增四句的基频与频谱距离和原句一致，再按静音切分逐镜对齐。</p></div>
+      <div class="mk"><div class="no">04 · 后期</div><h3>ffmpeg 全流程</h3><p>运动补偿插帧把 10 秒素材拉伸到 11–16 秒，20 路交叉叠化，统一调色与双语字幕；旁白、环境声与本地合成配乐三轨混音，片尾自然渐隐。</p></div>
+    </div>
+    <div class="flow"><b>流程</b>：分镜与提示词 → 关键帧 → 图生视频 → 插帧拉伸 → 配音切分 → 时间线与字幕 → 环境声 / 混音 → 调色出片。文字、字幕、调色、配乐全部在本地完成，不耗生成积分。</div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-brand"><svg class="seal" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="10" fill="#2563A8"/><rect x="8" y="8" width="48" height="48" rx="6" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/><text x="32" y="45" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',SimSun,serif" font-size="36" font-weight="700" fill="#F4F8FC">善</text></svg><span>陈祖善 · 影像档案</span></div>
+    <div class="foot-note">《深圳：鹏程万里，圳等你来》 · 04:00 · 20 个镜头<br>AI 生成画面 · 2026</div>
+  </div>
+</footer>
+
+<button class="fab" id="share" aria-label="复制本页链接">分享本页</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lb-backdrop" data-close></div>
+  <div class="lb-panel" role="dialog" aria-modal="true">
+    <div class="lb-media"><img id="lb-img" alt=""><button class="lb-close" data-close aria-label="关闭">×</button></div>
+    <div class="lb-body">
+      <span class="chip" id="lb-chip"><i></i><span id="lb-ch"></span></span>
+      <h3 id="lb-zh"></h3>
+      <div class="lb-en" id="lb-en"></div>
+      <div class="lb-row"><span class="m">旁白</span><p id="lb-vozh"></p></div>
+      <div class="lb-row"><span class="m">Voice</span><p class="en" id="lb-voen"></p></div>
+      <div class="lb-row"><span class="m">时间码</span><p id="lb-t"></p></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const SHOTS = [{"id": "s01", "chapter": "序", "zh": "深圳湾", "en": "SHENZHEN BAY", "vo_zh": "南海之滨，有一座城，名字里藏着鹏鸟的翅膀。", "vo_en": "By the South China Sea, a city named after the mythical roc.", "t": "00:00", "len": 14}, {"id": "s02", "chapter": "山海", "zh": "梧桐山", "en": "WUTONG MOUNTAIN", "vo_zh": "山在这里入海，城在山海之间生长。", "vo_en": "Mountains run into the sea; the city grows between them.", "t": "00:14", "len": 12}, {"id": "s17", "chapter": "山海", "zh": "天文台", "en": "SHENZHEN OBSERVATORY", "vo_zh": "星空之下，这座城也在仰望。", "vo_en": "Beneath the stars, this city looks up too.", "t": "00:26", "len": 15}, {"id": "s03", "chapter": "山海", "zh": "大鹏所城", "en": "DAPENG FORTRESS", "vo_zh": "六百年的所城，墙砖里都是海风。", "vo_en": "Six centuries of fortress walls, salted by the sea wind.", "t": "00:41", "len": 12}, {"id": "s04", "chapter": "山海", "zh": "较场尾", "en": "JIAOCHANGWEI COAST", "vo_zh": "海，是这座城的起点。", "vo_en": "The sea is where this city begins.", "t": "00:53", "len": 11}, {"id": "s05", "chapter": "山海", "zh": "甘坑客家小镇", "en": "GANKENG HAKKA TOWN", "vo_zh": "围屋的灯笼，还照着旧时的光。", "vo_en": "Lanterns in the old Hakka courtyards still glow with bygone days.", "t": "01:04", "len": 12}, {"id": "s18", "chapter": "山海", "zh": "莲花山公园", "en": "LIANHUASHAN PARK", "vo_zh": "山顶的风，吹过整座城。", "vo_en": "From the hilltop, the wind sweeps across the city.", "t": "01:16", "len": 15}, {"id": "s06", "chapter": "创新", "zh": "平安金融中心", "en": "PING AN IFC · 599M", "vo_zh": "从渔村到都市，只用了四十年。", "vo_en": "From fishing village to metropolis, in just forty years.", "t": "01:31", "len": 12}, {"id": "s07", "chapter": "创新", "zh": "市民中心", "en": "CIVIC CENTER", "vo_zh": "每一扇亮着的窗，都是一个向前的念头。", "vo_en": "Every lit window is a thought moving forward.", "t": "01:43", "len": 13}, {"id": "s19", "chapter": "创新", "zh": "龙岗双子塔", "en": "LONGGANG TWIN TOWERS", "vo_zh": "双塔并立，托起东部的天空。", "vo_en": "Twin towers stand side by side, lifting the eastern sky.", "t": "01:56", "len": 12}, {"id": "s08", "chapter": "创新", "zh": "无人机灯光秀", "en": "DRONE LIGHT SHOW", "vo_zh": "无人机在夜空里，写下一只鹏。", "vo_en": "Drones write a roc across the night sky.", "t": "02:08", "len": 11}, {"id": "s09", "chapter": "创新", "zh": "高新科技园", "en": "HIGH-TECH PARK", "vo_zh": "代码与灯光，在这里汇成一条河。", "vo_en": "Code and light merge into a single river here.", "t": "02:19", "len": 10}, {"id": "s10", "chapter": "创新", "zh": "深圳北站", "en": "SHENZHEN NORTH STATION", "vo_zh": "速度，是这座城的呼吸。", "vo_en": "Speed is how this city breathes.", "t": "02:29", "len": 11}, {"id": "s11", "chapter": "烟火", "zh": "东门老街", "en": "DONGMEN OLD STREET", "vo_zh": "但深圳，不只有速度。", "vo_en": "Yet Shenzhen is more than speed.", "t": "02:40", "len": 10}, {"id": "s12", "chapter": "烟火", "zh": "早茶", "en": "CANTONESE DIM SUM", "vo_zh": "一盅两件，热气腾腾，是日子本身。", "vo_en": "A pot of tea, two baskets of dim sum — life, warm and unhurried.", "t": "02:50", "len": 11}, {"id": "s13", "chapter": "烟火", "zh": "粤剧", "en": "CANTONESE OPERA", "vo_zh": "粤韵悠长，水袖一甩，就是百年。", "vo_en": "Cantonese opera — a flick of the sleeve spans a hundred years.", "t": "03:01", "len": 10}, {"id": "s14", "chapter": "烟火", "zh": "蛇口", "en": "SHEKOU", "vo_zh": "灯火落在海上，像一场不散的宴。", "vo_en": "Lights settle on the water like a feast that never ends.", "t": "03:11", "len": 11}, {"id": "s20", "chapter": "烟火", "zh": "大小梅沙", "en": "DAMEISHA & XIAOMEISHA", "vo_zh": "东部的海，把这座城轻轻抱住。", "vo_en": "The eastern sea holds the city gently.", "t": "03:22", "len": 12}, {"id": "s15", "chapter": "终", "zh": "湾区之光", "en": "BAY GLORY FERRIS WHEEL", "vo_zh": "鹏程万里，不止于远方。", "vo_en": "A boundless journey is more than a distant horizon.", "t": "03:34", "len": 11}, {"id": "s16", "chapter": "终", "zh": "深圳", "en": "SHENZHEN", "vo_zh": "深圳，圳等你来。", "vo_en": "Shenzhen — waiting for you.", "t": "03:45", "len": 15}];
+const CHAPS = [{"name": "序", "n": 1}, {"name": "山海", "n": 6}, {"name": "创新", "n": 6}, {"name": "烟火", "n": 5}, {"name": "终", "n": 2}];
+const CHAP_IDX = Object.fromEntries(CHAPS.map((c, i) => [c.name, i]));
+
+/* quality switch */
+const player = document.getElementById('player');
+const vsrc = document.getElementById('vsrc');
+document.getElementById('quality').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#quality button').forEach(x => x.classList.toggle('on', x === b));
+  const t = player.currentTime, playing = !player.paused;
+  player.src = 'video/shenzhen-' + b.dataset.q + '.mp4';
+  player.load();
+  player.addEventListener('loadedmetadata', function once() {
+    player.removeEventListener('loadedmetadata', once);
+    player.currentTime = t;
+    if (playing) player.play().catch(() => {});
+  });
+});
+
+/* chapter filter */
+const grid = document.getElementById('grid');
+const cards = [...grid.children];
+document.getElementById('filters').addEventListener('click', e => {
+  const b = e.target.closest('.fchip'); if (!b) return;
+  document.querySelectorAll('.fchip').forEach(x => x.classList.toggle('active', x === b));
+  const ch = b.dataset.ch;
+  cards.forEach((c, i) => {
+    const on = ch === 'all' || SHOTS[i].chapter === ch;
+    c.style.display = on ? '' : 'none';
+  });
+});
+
+/* lightbox */
+const lb = document.getElementById('lightbox');
+function openLB(i) {
+  const s = SHOTS[i];
+  document.getElementById('lb-img').src = 'shots/' + s.id + '.jpg';
+  document.getElementById('lb-img').alt = s.zh;
+  document.getElementById('lb-ch').textContent = s.chapter;
+  document.getElementById('lb-chip').className = 'chip chip-' + CHAP_IDX[s.chapter];
+  document.getElementById('lb-zh').textContent = s.zh;
+  document.getElementById('lb-en').textContent = s.en;
+  document.getElementById('lb-vozh').textContent = s.vo_zh;
+  document.getElementById('lb-voen').textContent = s.vo_en;
+  document.getElementById('lb-t').textContent = s.t + ' · 镜头 ' + s.len + ' 秒';
+  lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+function closeLB() {
+  lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+grid.addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (c) openLB(+c.dataset.i);
+});
+grid.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { const c = e.target.closest('.card'); if (c) { e.preventDefault(); openLB(+c.dataset.i); } }
+});
+lb.addEventListener('click', e => { if (e.target.closest('[data-close]')) closeLB(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) closeLB(); });
+
+/* share */
+const toast = document.getElementById('toast');
+function showToast(msg) { toast.textContent = msg; toast.classList.add('show'); clearTimeout(showToast.t); showToast.t = setTimeout(() => toast.classList.remove('show'), 2200); }
+document.getElementById('share').addEventListener('click', async () => {
+  const url = location.href;
+  try { await navigator.clipboard.writeText(url); showToast('链接已复制'); }
+  catch { prompt('复制本页链接', url); }
+});
+</script>
+</body>
+</html>
